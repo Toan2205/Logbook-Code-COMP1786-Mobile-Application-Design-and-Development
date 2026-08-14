@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#173B63</color>
+    <color name="primary_dark">#0E2947</color>
+    <color name="accent">#2878C8</color>
+    <color name="app_background">#F4F7FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="image_background">#E9EEF5</color>
+    <color name="text_primary">#18212B</color>
+    <color name="text_secondary">#687687</color>
+    <color name="delete_red">#B3261E</color>
+    <color name="white">#FFFFFF</color>
+</resources>

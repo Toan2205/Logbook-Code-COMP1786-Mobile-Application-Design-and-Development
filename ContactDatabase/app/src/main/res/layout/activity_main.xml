@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="@dimen/screen_padding">
+
+        <TextView style="@style/TextAppearance.ContactDatabase.Headline" android:text="@string/app_name" />
+        <TextView style="@style/TextAppearance.ContactDatabase.Subtitle" android:text="@string/app_subtitle" />
+
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.ContactDatabase.FormCard"
+            android:layout_marginTop="@dimen/space_large">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="@dimen/card_padding">
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.ContactDatabase.Input"
+                    android:hint="@string/full_name" app:startIconDrawable="@drawable/ic_person">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/editName"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textPersonName|textCapWords" android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.ContactDatabase.Input"
+                    android:hint="@string/date_of_birth" app:startIconDrawable="@drawable/ic_calendar"
+                    app:endIconMode="custom" app:endIconDrawable="@drawable/ic_calendar">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/editDateOfBirth"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:clickable="true" android:cursorVisible="false" android:focusable="true"
+                        android:inputType="none" android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.ContactDatabase.Input"
+                    android:hint="@string/email" app:startIconDrawable="@drawable/ic_email">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/editEmail"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textEmailAddress" android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView style="@style/TextAppearance.ContactDatabase.Section" android:text="@string/select_avatar"
+                    android:layout_marginTop="@dimen/space_small" />
+                <TextView style="@style/TextAppearance.ContactDatabase.Helper" android:text="@string/avatar_helper" />
+
+                <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_medium" android:fillViewport="true" android:scrollbars="none">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:gravity="center_horizontal" android:orientation="horizontal">
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/avatarCard1" style="@style/Widget.ContactDatabase.AvatarCard"><ImageView android:id="@+id/avatarImage1" style="@style/Widget.ContactDatabase.AvatarImage" android:contentDescription="@string/contact_avatar" /></com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/avatarCard2" style="@style/Widget.ContactDatabase.AvatarCard"><ImageView android:id="@+id/avatarImage2" style="@style/Widget.ContactDatabase.AvatarImage" android:contentDescription="@string/contact_avatar" /></com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/avatarCard3" style="@style/Widget.ContactDatabase.AvatarCard"><ImageView android:id="@+id/avatarImage3" style="@style/Widget.ContactDatabase.AvatarImage" android:contentDescription="@string/contact_avatar" /></com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/avatarCard4" style="@style/Widget.ContactDatabase.AvatarCard"><ImageView android:id="@+id/avatarImage4" style="@style/Widget.ContactDatabase.AvatarImage" android:contentDescription="@string/contact_avatar" /></com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/avatarCard5" style="@style/Widget.ContactDatabase.AvatarCard"><ImageView android:id="@+id/avatarImage5" style="@style/Widget.ContactDatabase.AvatarImage" android:contentDescription="@string/contact_avatar" /></com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <com.google.android.material.button.MaterialButton android:id="@+id/buttonSave"
+                    style="@style/Widget.ContactDatabase.PrimaryButton" android:text="@string/save_contact"
+                    android:layout_marginTop="@dimen/space_large" app:icon="@drawable/ic_save" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/buttonViewContacts"
+                    style="@style/Widget.ContactDatabase.SecondaryButton" android:text="@string/view_contacts"
+                    android:layout_marginTop="@dimen/space_small" app:icon="@drawable/ic_contacts" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
