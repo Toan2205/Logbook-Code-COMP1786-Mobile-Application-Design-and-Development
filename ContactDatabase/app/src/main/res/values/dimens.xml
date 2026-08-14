@@ -1,6 +1,0 @@
-<resources>
-    <dimen name="screen_padding">20dp</dimen><dimen name="card_padding">20dp</dimen><dimen name="item_padding">16dp</dimen>
-    <dimen name="space_tiny">4dp</dimen><dimen name="space_small">8dp</dimen><dimen name="space_medium">16dp</dimen><dimen name="space_large">24dp</dimen>
-    <dimen name="avatar_size">52dp</dimen><dimen name="avatar_radius">26dp</dimen><dimen name="list_avatar_size">64dp</dimen><dimen name="list_avatar_radius">32dp</dimen>
-    <dimen name="avatar_stroke">1dp</dimen><dimen name="avatar_selected_stroke">3dp</dimen><dimen name="avatar_selected_elevation">6dp</dimen>
-</resources>
