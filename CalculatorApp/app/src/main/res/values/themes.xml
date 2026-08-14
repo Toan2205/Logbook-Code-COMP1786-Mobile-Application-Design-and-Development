@@ -1,9 +1,0 @@
-<resources>
-    <style name="Base.Theme.BasicCalculator" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">@color/operator_button</item><item name="colorSecondary">@color/equals_button</item>
-        <item name="android:fontFamily">sans</item><item name="android:windowBackground">@color/calculator_background</item>
-        <item name="android:statusBarColor">@color/status_bar</item><item name="android:navigationBarColor">@color/status_bar</item>
-        <item name="android:windowLightStatusBar">false</item><item name="android:windowActionModeOverlay">true</item>
-    </style>
-    <style name="Theme.BasicCalculator" parent="Base.Theme.BasicCalculator" />
-</resources>
